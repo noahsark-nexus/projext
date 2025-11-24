@@ -1,7 +1,7 @@
 
 [tool.poetry]
 name = "projext"
-version = "0.1.0a0"
+version = "0.1.0"
 description = "Generate a project map from a directory."
 authors = ["noahsark-nexus <noahsark.nexus@gmail.com>"]
 license = "MIT"

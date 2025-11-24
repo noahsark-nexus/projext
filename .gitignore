@@ -1,6 +1,5 @@
-memos/
-project_tree.json
 project_tree.md
+project_tree.txt
 
 # Byte-compiled / temporary files
 __pycache__/
